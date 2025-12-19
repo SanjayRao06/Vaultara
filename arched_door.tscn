@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://dv4ecw3ypo6xq"]
+
+[ext_resource type="PackedScene" uid="uid://m8g1xx6qxskc" path="res://models/building/wall_arched.glb" id="1_kq0l4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7jr5e"]
+size = Vector3(4, 4, 1)
+
+[node name="arched_door" type="StaticBody3D"]
+
+[node name="wall_arched2" parent="." instance=ExtResource("1_kq0l4")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9604645e-08, 2, 0)
+shape = SubResource("BoxShape3D_7jr5e")

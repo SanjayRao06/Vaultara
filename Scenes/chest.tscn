@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dyrmsi3mr8qvi"]
+
+[ext_resource type="PackedScene" uid="uid://co1nk8luk7ol1" path="res://models/chest_gold/chest_gold.glb" id="1_lyb87"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lyb87"]
+size = Vector3(0.1, 0.7, 0.5)
+
+[node name="Chest" type="StaticBody3D"]
+
+[node name="chest_gold2" parent="." instance=ExtResource("1_lyb87")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(18.97, 0, 0, 0, 2.0077198, 0, 0, 0, 2.8799999, -0.04499998, 0.60115796, -0.055999964)
+shape = SubResource("BoxShape3D_lyb87")
